@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-19T00:52:01.608Z",
+  "ok": true,
+  "seconds": 29,
+  "tickers": 110,
+  "yahooOk": 101,
+  "yahooErrors": 0,
+  "si": {
+    "ok": false,
+    "src": "retrato",
+    "msg": "HTTP 403 · HTTP 403 · HTTP 403 · usando retrato de 2026-12-15"
+  },
+  "tv": {
+    "ok": true
+  },
+  "entrada": {
+    "ok": true,
+    "at": "2026-12-15T13:32:35.576Z",
+    "n": 110,
+    "si": true
+  },
+  "strip": {
+    "IBOV": true,
+    "IFIX": true,
+    "USD": true,
+    "SPX": true
+  },
+  "bytes": 300804
+}
