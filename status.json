@@ -1,0 +1,43 @@
+{
+  "at": "2027-01-02T00:57:16.142Z",
+  "ok": true,
+  "seconds": 29,
+  "tickers": 110,
+  "yahooOk": 101,
+  "yahooErrors": 0,
+  "si": {
+    "ok": false,
+    "src": "retrato",
+    "msg": "HTTP 403 · HTTP 403 · HTTP 403 · usando retrato de 2026-12-15"
+  },
+  "tv": {
+    "ok": true
+  },
+  "entrada": {
+    "ok": true,
+    "at": "2026-12-15T13:32:35.576Z",
+    "n": 110,
+    "si": true
+  },
+  "strip": {
+    "IBOV": true,
+    "IFIX": true,
+    "USD": true,
+    "SPX": true
+  },
+  "bytes": 322558,
+  "grafico": {
+    "ok": true,
+    "ativos": 101,
+    "indices": {
+      "IBOV": "cache (falha ao atualizar)",
+      "CDI": "cache",
+      "SPXTR": "cache",
+      "NDX": "cache",
+      "FX": "cache",
+      "SMLL": "cache (falha ao atualizar)",
+      "IFIX": "cache (falha ao atualizar)"
+    },
+    "bytes": 934772
+  }
+}
